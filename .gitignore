@@ -1,0 +1,17 @@
+/.vs/
+/.vscode/
+/.idea/
+/Backup*/
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Content/Developers/
+/Content/Collections/
+*.sln
+*.slnx
+*.suo
+*.user
+.vsconfig
+UpgradeLog*.htm
+*.log
