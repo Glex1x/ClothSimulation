@@ -2,6 +2,8 @@
 
 Курсовой проект по физике на C++ в Unreal Engine 5.8. Полотно состоит из точек, соединённых пружинами. Оно провисает под собственным весом, реагирует на порывы ветра и огибает сферу.
 
+[Видео демонстрации симуляции на Google Диске](https://drive.google.com/file/d/1ZAdZSL7q9YtJKLXRpEiV1z3Tq9KvJbdY/view?usp=sharing)
+
 ## Сборка и запуск на Windows
 
 Понадобятся Unreal Engine 5.8 и Visual Studio 2022 с компонентами «Разработка игр на C++» и Windows SDK.
